@@ -2,6 +2,8 @@
 
 ## 0.4.6 (unreleased)
 
+- The README and the package description carry the product name Cloudbrine Imagescaling Blob Loader.
+  The package name stays `zodb-pgjsonb-thumborblobloader`.
 - Declare and test Python 3.14 and 3.15 support: trove classifiers and CI test
   matrix. The test suite passes on 3.15.0 without code changes. The Docker
   image stays on Python 3.13.
