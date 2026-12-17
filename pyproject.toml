@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "zodb-pgjsonb-thumborblobloader"
 dynamic = ["version"]
-description = "Thumbor image loader reading blobs from zodb-pgjsonb blob_state table"
+description = "Cloudbrine Imagescaling Blob Loader: Thumbor image loader reading blobs from zodb-pgjsonb blob_state table"
 readme = "README.md"
 license = "ZPL-2.1"
 requires-python = ">=3.12"

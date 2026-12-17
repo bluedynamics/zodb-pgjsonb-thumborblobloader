@@ -1,5 +1,7 @@
 # zodb-pgjsonb-thumborblobloader
 
+**Cloudbrine Imagescaling Blob Loader**, part of [Cloudbrine](https://cloudbrine.org/)
+
 Thumbor 7.x image loader that reads blob data directly from the [zodb-pgjsonb](https://github.com/bluedynamics/zodb-pgjsonb) `blob_state` PostgreSQL table.
 
 ## Overview
@@ -187,7 +189,7 @@ pytest
 ## Documentation
 
 This package is documented together with [plone-pgthumbor](https://github.com/bluedynamics/plone-pgthumbor):
-**https://bluedynamics.github.io/plone-pgthumbor/**
+**https://plone-pgthumbor.cloudbrine.org/**
 
 - [Architecture](https://github.com/bluedynamics/plone-pgthumbor/blob/main/docs/sources/explanation/architecture.md) -- request flow, loader integration
 - [Configuration Reference](https://github.com/bluedynamics/plone-pgthumbor/blob/main/docs/sources/reference/configuration.md) -- all thumbor.conf settings
